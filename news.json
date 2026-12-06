@@ -1,10 +1,165 @@
 {
-  "日本": [],
-  "国際": [],
-  "AI・IT": [],
-  "教育": [],
-  "音楽": [],
+  "日本": [
+    {
+      "title": "前橋のクマ、排水路出口塞いだベニヤ板破って逃げ出し２人襲撃…専門家「クマの力を侮っていたのでは」 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cFJGcmdMN2NRNk9LcnZvNEYtYmF6THdObXkwLWdUbkxMdUN4LVZnWEdRRWU4LVlIcUU1eE1BVWR2a3k0UUdPMUpOYzYyVFBsWlAxQmlnbXJ3QktVeERhSXE4MlAxQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 11:58:00 GMT",
+      "source": "読売新聞"
+    },
+    {
+      "title": "米軍、基地襲撃の死刑囚に銃殺刑を執行　 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sRDR0alY2dmlHaU9SUWpaYW9TU25pQTVIdW1vUmNPOXBNckktVTBWVkRYSXFMZ1BKQUFtWHUtdHYxZnJiZUNIRU1pWXhra05GeFR6aGd2TEdWYnBYeF9SQtIBZkFVX3lxTE9TRnlOWnI5aUZpYWZVUENwdDNGSy1oQy1CaG9jdXlqWDRZQmFCajZWNHlFZGl2SVBOcTR0d3JmaG5nNlJHNmZYZ3AxNzI0UjRwek9UMTRmUlhjSnJkeVdBMS1PRVBBQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:06:52 GMT",
+      "source": "BBC"
+    },
+    {
+      "title": "熊本県・大分県で線状降水帯が発生のおそれ 大雨に厳重警戒 - ウェザーニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44YlQ3ejV1S3FkTzg2SGhUVmlqZl9kQ09CSE1jMjZvUlR4OTVlVXVzRFJEVF9TUFFrbk4zTEhXSGRud2RSUTkyRkY1aGV4R1NtdDlQNw?oc=5",
+      "published": "Sun, 06 Dec 2026 08:29:00 GMT",
+      "source": "ウェザーニュース"
+    },
+    {
+      "title": "アフリカにおけるロシアの軍事プレゼンス、ウクライナが突いたその弱点とは - CNN.co.jp",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14TTZGY0M5Ry1ZNHgwWmpody1LQkd0VC1oQU55VXk0SlpxOHJDcE5ZSTAwNVVUMkhKWUJoU180cjZjcXBRTFlOellwdlM1OTBiVkFN?oc=5",
+      "published": "Sun, 06 Dec 2026 09:12:00 GMT",
+      "source": "CNN.co.jp"
+    },
+    {
+      "title": "【独自】米、日本の防衛費規模に不満伝達 11月非公開会合で - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzODdoQUZiQzZhY1lTbGFuWExCVG03LWp0M2piSTltNkJqN3BzR3ViVUJQWlBqZEdYSHN2Tng3OGZHUWpPMWZjZnlaekJadkVS?oc=5",
+      "published": "Sun, 06 Dec 2026 12:59:25 GMT",
+      "source": "Yahoo!ニュース"
+    }
+  ],
+  "国際": [
+    {
+      "title": "米陸軍が８１年ぶり銃殺刑、当初ライブ配信計画も中止…空砲を撃つ９人含む１４人が執行 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQR1hmc0dpT2JPNGx1MzNnLWVKWEtwblU4WS1Ha1B6c0Q3b1RwSHR6SU5LcTZKUWpSQldqU0tKTGZhUGJrZEhiYTZpMzA3blBmZ3VpU0kwZTV1Q0pMdk1BeGln?oc=5",
+      "published": "Sun, 06 Dec 2026 11:05:00 GMT",
+      "source": "読売新聞"
+    },
+    {
+      "title": "露兵70万人死亡推計 露外相認めず - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJUkQ4YTV2Q2tLcGN0bndUb1U3ZWtjdzV5LWduNUM2V2xRNkNSd2JUY1Ezbm5lWnk3eTA3THRVMmE1dEdGUEJxTzBVOUp6b0ZQ?oc=5",
+      "published": "Sun, 06 Dec 2026 14:28:38 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "パキスタンの鉱山関連施設が襲撃され外国人ら８人死亡、特殊部隊が犯人射殺し人質救出…分離独立派が犯行声明 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWmtxS0g0b21MUlo1Zy1rN3V4Si1EaXoyekxGWWlEVXp5UzNacHcwNkdEOUFRaUhFVF9QSmRaNkRsNUpzS2pnN0VLSEN0a18zMVdaZmNNdlFTZndDWHJEdmNB?oc=5",
+      "published": "Sun, 06 Dec 2026 08:33:00 GMT",
+      "source": "読売新聞"
+    },
+    {
+      "title": "米F16戦闘機墜落、味方誤射か ホルムズ海峡付近 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FaXFKY1E5Z3otS25La3M0YS1mUFg0bHpIV3M0SG1qNW1uRkpKWE9nanBnck42OWdiWG94WmN2b1hhM2plY2ZFbWpSVkNROU9xS1FJVzVVUkw4V2JETVdnUVFXNDNyWFFTZWYzOF9xalZ5T2w2ZVE?oc=5",
+      "published": "Sun, 06 Dec 2026 03:36:46 GMT",
+      "source": "産経ニュース"
+    },
+    {
+      "title": "イスラエル、ガザでハマス軍事部門トップを殺害 夜間空爆で - ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ENnJUanBqYzViMVZXR1o5MW9YZURvb1RpWlJ0aHdyS2hoMzhlVU45VXJVVFpNZm13Y2ZkWXZhdlJkRnBmM0hhaDRfN1o0bWQ0NGx6WGtUdzNsVTJObVBkWnYzT2R4VlBUM2VwNExwdGwxMDjSAXhBVV95cUxQTnVvRlRTVGVDRnRyc3VtYmItZll6SFBxclhuUFY0WHQzbm9WYjZmbnFCSUpYZ1MxcTZfZGUzMEJTNFByMEFFNU5wZ04wZjVSNU9sS1RVOGJPaUp4RTVmNzFabDYwZFp5RlZVZE0wSlNnSHFYaHlVX28?oc=5",
+      "published": "Sun, 06 Dec 2026 07:53:00 GMT",
+      "source": "ｄメニューニュース"
+    }
+  ],
+  "AI・IT": [
+    {
+      "title": "ITシステムの暗号技術に脆弱性 米AI大手2社が共同声明、「次世代」への早期移行推奨（産経新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vVjU3aXZZV2djcHVPUFlEdXZFMkJiZzlDbThqbTRUa1RDZ0V3Rkk1bFFCSC1XTG1kbnZPbEJ0UVhlRmZuNU1CS19Wd0hMSTRFXzFyM0NvQ3BDa3VKUVBDZGpQZjRJdDhiQ3V0UERlV2VuTzM4eDNub1AzVWxpb28?oc=5",
+      "published": "Sun, 06 Dec 2026 00:01:51 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」 技術的負債の清算とAI活用のリアルに迫る - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6SlFVQXYwTWY0ZTk2eWpvV0RvMW5mNTB5a3d2Q3FrUmVoT185YUhHLWt4ZmoyTngtMV9zV0k1aUNpRWFwdkZEbFd0VFBiVkhCR3hUMlk3c2ItSWlqNEgtVDgxNnVoU2lwRElCYkhPV2dIUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 23:00:00 GMT",
+      "source": "ITmedia"
+    },
+    {
+      "title": "AIでサイバー脅威増、国内IT責任者の5割弱が認識 英コルト調査 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ydUV6SWxIQ3hIcUpPV2xTYm1IVG1FcTdTSW91OG1KaU51QW13bnlhTG9VT0UwbUY1VTJKWXdhbHZ1S1R5TG41QkNaNjRzdXQtck9QMEFkb3ZjbjRZaDM3dE01N3JBcW1BOHpkcw?oc=5",
+      "published": "Thu, 03 Dec 2026 07:16:34 GMT",
+      "source": "日本経済新聞"
+    },
+    {
+      "title": "アイスマイリー、「全国AIエージェント活用事例マップ」を公開！製造・IT・行政・金融など全国62事例を収録 - アットプレス",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JUUtfMmw2Unh1aUhLb1dzUFRwOE9yVG9PM0M3OTA2U0NQc0xtSkZkcDRoTWtrWGtoQVFRTU56TUVMTmVKNUhPOXc4UjdOcTQ?oc=5",
+      "published": "Fri, 04 Dec 2026 02:00:00 GMT",
+      "source": "アットプレス"
+    },
+    {
+      "title": "AWS、AI時代にデータセンター建設を刷新 - 稼働まで30カ月から12カ月に短縮 - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tdDBtT0tWX3ppTlB4VUtTbWNRY281VUhxRVo4V0s4MzhyQ2FpdWJHNlRiSEZBaU5veExWdEN5cWpaazNNMUVnYUNoaktyanZ5YWFMa2xUeWc0RGpYYmRmdjhCa0lRMkxK?oc=5",
+      "published": "Fri, 04 Dec 2026 01:11:23 GMT",
+      "source": "マイナビニュース"
+    }
+  ],
+  "教育": [
+    {
+      "title": "15歳で出産 現実教える性教育願う - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83SFpjWkZsYUlnWlNRSlgyak9lbzZCUzM1YWZNbzNGQzJGaTktUS05eXlobEpxaV9admNjWVBDU2E2ZDhrS3docGE3dHBCbWJZ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:39:24 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "教育のいま：568回で初 東大への異例の検証依頼、背景に浮かぶ国の思惑 - 毎日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kMkNiZG1DclFiemRiNWNOQVlTMTloSnFURGZFbnJVY250anU4b2xzYVJndFpLOGlVbFpXZUJxaXh1TWlrTThqclRLYi0xZGZwSTVjNmgyd2w4NVFYM0NJa0dMUHVyblpO?oc=5",
+      "published": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "source": "毎日新聞"
+    },
+    {
+      "title": "岐阜県優秀校、４校表彰式 教育実践、光る工夫 - 岐阜新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kX2l5ZGVRdnVVODdKaVE3ZUp4NHBfX1hWcmV5RHN6VGM2eExJUHBoa25tcEF4OVdSQlVOT1RCY3dIOW9lN0N5TXJNdnJRQmctOWh2YkJR?oc=5",
+      "published": "Fri, 04 Dec 2026 22:13:00 GMT",
+      "source": "岐阜新聞デジタル"
+    },
+    {
+      "title": "広がる教員への道 教育大はどう変わる? 東京学芸大学長が語る養成 動画 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2dKWW9KM3c4SDRwVUZDRmhTU1M0ZFdOdGhsV0w4amoyeWx4QjVFWEdqdk1IUC1uS1F2dEUtV19JWkVVZ1VpZTBwYXhVb3FBWnRHQVFxNWtNb3p0WVlaQ045blJDbVhHN2ZDUDZOSjRyWEYzVHF6OTY3MTloZ3lWMTdETFlYdVRPaHFLYWgwem4?oc=5",
+      "published": "Fri, 04 Dec 2026 21:00:00 GMT",
+      "source": "朝日新聞"
+    },
+    {
+      "title": "韓国で漢字教育が復活する？ 小学校教科書にハングルとの併記案が浮上 読解力低下が背景にあるというが… - 東京新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JbHVuWEFSRTYwSDJ0LVVfV1VkbWJEUDk3Rjk0dkVDa0pqZVhEUVNJWUlTR0xmblUyRXI0bWVnSk9nZnZuWjhFb1F5cmVoM2tRa2h3?oc=5",
+      "published": "Sat, 05 Dec 2026 21:00:00 GMT",
+      "source": "東京新聞"
+    }
+  ],
+  "音楽": [
+    {
+      "title": "令和8年音楽トレンドは「ドパガキ」と「セロトニン」 トンチキ隆盛の裏でラブソング復権 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8teGZORWxVY29HU3kyMUZZWXRrcUpudk8zNTBSSlA5YXZ6NUduQXotRWRWRXktazk5dEo4NnJnQWR0bVl4QTdEbTFxZEJ5RjEzbnNoVzVqV1VySGx4RXV2bUY0MUJ4bXIybklVM3NLNGItRW4yWFE?oc=5",
+      "published": "Sun, 06 Dec 2026 01:30:00 GMT",
+      "source": "産経ニュース"
+    },
+    {
+      "title": "斉藤和義「The Covers」特集回で音楽の原点深掘り、錦戸亮との未公開トークも放送 - ナタリー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9lLS1JOTRxQzNHcTc4ZHYwVlB5LUlsWG9HQ1MyYVRST3N6OGNCMFVWRW93WktWaXBweXA2WWR6TFMzM3dTMkZqRlRRVkc?oc=5",
+      "published": "Fri, 04 Dec 2026 05:04:00 GMT",
+      "source": "ナタリー"
+    },
+    {
+      "title": "YOASOBIが全国6都市で初ツーマンツアー（音楽ナタリー） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44Q3FlQURGY2pGV0hJT1liTFZidjdaWFU4aDJuLVhwRTFlaWtOeW12X2p1UklyUERyMFpsY2tqX1VydlZqd3ZQcXdJTjhvMVJsd2h3S2lSR1EzMHROLWtHc2dic3ZnUFRsTnZXYzZJMmZIZl9FcUNsUjdEdl82akk?oc=5",
+      "published": "Sun, 06 Dec 2026 14:21:11 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "まほステ5周年オーケストラ音楽祭が閉幕、シリーズ最新作は原作メインストーリー第2部を4部作で（ステージナタリー） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oMmt6UGs0TlQzVDkybnZJcW4tQTNtVldfZVktLUtrd19fbnJyb2dyMkFGbVJkUVk1aE9UczlNU2hydEZTd0NFSHc2LUVfdHNRdF9NRkRDSGhCTkROOEw5Q3A5MDM1OFJCZlBBelFWb0g3alJqVzk3emQ0QlE3S00?oc=5",
+      "published": "Sun, 06 Dec 2026 13:59:10 GMT",
+      "source": "Yahoo!ニュース"
+    },
+    {
+      "title": "英国ロイヤル・バレエ 来日公演「ジゼル」 | クラシック音楽館 - NHK ONE",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zNzRiT093OEVuSXpKMEJtMlVZdlhyNXF0cDBZUjcyRldaMzV1WXA2ajE0bEdGSUFiR29lbHcycnpGeTgzRVMtN2tXTERmemVQYmttWjM0dk0yRm5OVWxYOV9wVVhmOVB3dExjdUJ6Rk9DeHhxb3JHWkhWMTlDWFE?oc=5",
+      "published": "Sat, 05 Dec 2026 12:13:16 GMT",
+      "source": "NHK ONE"
+    }
+  ],
   "_meta": {
-    "updated_at": "2026-12-06T05:12:28.462886+00:00"
+    "updated_at": "2026-12-06T14:59:07.842658+00:00"
   }
 }
